@@ -1,0 +1,2 @@
+"""Chemistry-focused RAG toolkit."""
+
